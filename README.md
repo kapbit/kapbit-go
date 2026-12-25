@@ -7,6 +7,9 @@ workflows.
 > [!IMPORTANT]
 > Early-stage project: APIs and behavior are subject to breaking changes.
 
+> **Upcoming Architecture:** A new **dual-storage** design is planned as the
+> next development milestone. See [docs/design](docs/design) for details.
+
 - [Kapbit: Lightweight Workflow Engine for Go](#kapbit-lightweight-workflow-engine-for-go)
   - [Why Kapbit?](#why-kapbit)
   - [Key Features](#key-features)
